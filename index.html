@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akshay Chandankhede | DevOps engineer</title>
+<meta name="description" content="DevOps engineer with 5+ years in AWS, Kubernetes, Terraform, CI/CD and Apigee.">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@1,800&family=Exo+2:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fb;--ink:#14213d;--soft:#4a5878;--accent:#2443c9;--on:#fff;--line:#c9d3e8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1830;--ink:#e8edfa;--soft:#a9b6d6;--accent:#8fa6ff;--on:#0f1830;--line:#2c3a61;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.125rem/1.6 "Source Sans 3",system-ui,sans-serif}
+main,header,footer{max-width:46rem;margin:auto;padding:1.5rem}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,8vw,4.2rem);margin:2.5rem 0 1rem}
+h2{font-size:1.7rem;margin:3.5rem 0 1rem}
+h3{font-size:1.15rem}
+a{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem}
+p{color:var(--soft);max-width:36rem}
+.btn{display:inline-block;margin-top:1.5rem;padding:.7rem 1.3rem;background:var(--accent);color:var(--on);border-radius:6px;text-decoration:none;font-weight:600}
+ol{list-style:none;padding:0;border-left:3px solid var(--accent)}
+ol>li{position:relative;padding:0 0 1.4rem 1.5rem}
+ol>li::before{content:"";position:absolute;left:-9px;top:.45rem;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+article{border-top:1px solid var(--line);padding:1.2rem 0}
+ul{padding-left:1.2rem;color:var(--soft)}
+
+/* futuristic theme */
+:root,:root{--bg:#050505;--ink:#f5f5f5;--soft:#bdbdbd;--accent:#ff2633;--on:#000;--line:#3a1518;color-scheme:dark}
+html{scroll-padding-top:4rem}
+body{font-family:"Exo 2",system-ui,sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.55}
+header{position:sticky;top:0;z-index:5;max-width:none;background:#050505e6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.8rem 1rem}
+nav{justify-content:center;gap:.4rem 1.2rem;font-size:1rem}
+main,footer{max-width:62rem}
+h1,h2{font-family:Saira,system-ui,sans-serif}
+h1{font-size:clamp(2rem,8vw,4.4rem);text-shadow:0 0 24px #ff263380}
+#role{color:var(--accent);min-height:1.6em;font-size:1.3rem}
+.btn{box-shadow:0 0 22px #ff263370}
+.stats,.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))}
+.stats{margin-top:2.5rem}
+.stats b{display:block;font:700 2.4rem Saira,sans-serif;color:#ff2633}
+.stats div,article{border:1px solid var(--line);border-radius:4px 18px;background:#121212e6;padding:1.2rem;transition:transform .25s,border-color .25s,box-shadow .25s,opacity .6s}
+article:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 0 24px #ff263340}
+.hide{opacity:0;transform:translateY(24px)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* sporty */
+h1,h2,h3,.stats b{font-family:Saira,system-ui,sans-serif;font-style:italic;text-transform:uppercase}
+h2{border-bottom:3px solid var(--accent);padding-bottom:.4rem}
+.stats div,article{border-radius:0;border-left:5px solid var(--accent);clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%)}
+.btn{border-radius:0;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);padding:.7rem 2rem}
+/* menu + sci-fi */
+#menu{display:none;margin-left:auto;background:none;border:1px solid var(--accent);color:var(--ink);font:600 1rem Saira,sans-serif;padding:.4rem 1.2rem;text-transform:uppercase}
+nav a{color:var(--ink);text-decoration:none;text-transform:uppercase;font-weight:600;padding:.35rem .9rem;transform:skewX(-12deg);background:linear-gradient(var(--accent),var(--accent)) left/0 100% no-repeat;transition:background-size .25s,color .25s}
+nav a:hover,nav a:focus-visible,nav a.on{background-size:100% 100%;color:#000}
+#bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+@media (max-width:640px){#menu{display:block}nav{display:none}nav.open{display:grid;margin-top:.6rem}nav.open a{animation:in .3s both}nav a:nth-child(2){animation-delay:.05s!important}nav a:nth-child(3){animation-delay:.1s!important}nav a:nth-child(4){animation-delay:.15s!important}}
+@keyframes in{from{opacity:0;translate:-30px 0}}
+#boot{position:fixed;inset:0;z-index:20;display:grid;place-content:center;background:#050505;color:var(--accent);font:800 italic 1.3rem Saira,sans-serif;text-transform:uppercase;pointer-events:none;animation:boot 1.4s forwards}
+@keyframes boot{70%{opacity:1}to{opacity:0;visibility:hidden}}
+#scan{position:fixed;left:0;right:0;top:0;height:2px;background:var(--accent);box-shadow:0 0 18px 4px #ff263370;pointer-events:none;opacity:.5;animation:scan 7s linear infinite}
+@keyframes scan{from{translate:0 -10px}to{translate:0 100vh}}
+h1{animation:glitch 5s 1.4s infinite}
+@keyframes glitch{0%,92%,100%{text-shadow:0 0 24px #ff263380;translate:0}94%{text-shadow:-5px 0 #ff2633,5px 0 #fff;translate:3px}97%{text-shadow:5px 0 #ff2633,-3px 0 #777;translate:-3px}}
+@media (prefers-reduced-motion:reduce){#boot,#scan{display:none}h1,nav.open a{animation:none}}
+/* assistant console + name */
+.word{display:inline-block;white-space:nowrap}
+.word b{display:inline-block;animation:letter .6s both}
+@keyframes letter{from{opacity:0;transform:translateY(-40px) rotateX(90deg);color:#ff2633;filter:blur(8px)}}
+#ai{border:1px solid var(--line);border-left:5px solid var(--accent);background:#121212e6;padding:.9rem 1.2rem;margin:1rem 0}
+#log{font:1rem ui-monospace,monospace;min-height:5em;margin:.5rem 0 0}
+.wave{display:flex;align-items:center;gap:4px;height:28px}
+.wave i{width:4px;height:100%;background:var(--accent);animation:wave .7s ease-in-out infinite alternate}
+.wave i:nth-child(3n){animation-delay:-.3s}.wave i:nth-child(3n+1){animation-delay:-.55s}
+.done .wave i{animation-duration:1.8s;opacity:.55}
+@keyframes wave{from{transform:scaleY(.15)}}
+@media (prefers-reduced-motion:reduce){.wave i{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<header><button id="menu" aria-expanded="false">Menu</button><nav><a href="#impact">Highlights</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav><i id="bar"></i></header>
+<div id="boot" aria-hidden="true">Initialising profile</div>
+<div id="scan" aria-hidden="true"></div>
+<main>
+<h1>Akshay Chandankhede</h1>
+<div id="ai"><div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p id="log"></p></div>
+<p id="role">DevOps Engineer</p>
+<p>DevOps, cloud and site reliability engineer in Pune, with 5+ years in AWS infrastructure, Kubernetes, Terraform, CI/CD, release and incident management.</p>
+<a class="btn" href="#contact">Get in touch</a>
+<div class="stats"><div><b>5+</b>years of experience</div><div><b>250+</b>APIs migrated to Apigee X</div><div><b>2</b>certifications</div></div>
+<h2 id="impact">Highlights</h2>
+<article><h3>250+ APIs moved from Apigee Edge to Apigee X</h3><p>Led the migration, including developer apps, API products and TLS certificates, while preserving consumer credentials and backward compatibility.</p></article>
+<article><h3>Repeatable releases for event-driven systems</h3><p>Provisioned EventBridge, SQS, DLQ, DynamoDB and Lambda with Terraform and wrote the release playbooks.</p></article>
+<article><h3>Monitoring for Apigee Cassandra</h3><p>Configured multi-node clusters and built Prometheus, Grafana and Alertmanager monitoring for availability, replication lag, latency and API errors.</p></article>
+<h2 id="experience">Experience</h2>
+<ol>
+<li><h3>DevOps Engineer, Bitwise Solutions</h3><p>May 2024 to present</p><ul><li>Manage releases, change management and production deployments.</li><li>Handle incidents and root cause analysis, and keep stakeholders informed.</li><li>Built Jenkins, Maven and Cloud Build pipelines for multi-environment API deployments.</li><li>Automate DevOps tasks with Claude Code and MCP servers.</li></ul></li>
+<li><h3>Senior DevOps Engineer, TO THE NEW</h3><p>November 2021 to January 2024</p><ul><li>Led daily DevOps operations and assigned tasks to team members.</li><li>Managed deployments and AWS infrastructure for a FinTech application.</li><li>Built Jenkins pipelines for Android banking applications.</li><li>Supported Kubernetes workloads and provisioned environments with Terraform.</li></ul></li>
+<li><h3>AWS DevOps Engineer, Cloudblitz Technologies</h3><p>November 2020 to November 2021</p><ul><li>Built highly available AWS infrastructure and VPC networking.</li><li>Integrated Maven with Jenkins and managed Git release workflows.</li></ul></li>
+</ol>
+<h2 id="skills">Skills</h2>
+<div class="grid">
+<article><h3>Cloud</h3><p>AWS (EC2, EKS, ECS, Lambda, S3, RDS, VPC, IAM, Route 53, EventBridge, SQS, DynamoDB, CloudWatch and more), Microsoft Azure, Google Cloud Build</p></article>
+<article><h3>Containers and infrastructure as code</h3><p>Kubernetes, Amazon EKS, Docker, Docker Compose, Terraform, AWS CloudFormation</p></article>
+<article><h3>CI/CD</h3><p>Jenkins, GitHub Actions, Google Cloud Build, Maven, Git, JFrog Artifactory</p></article>
+<article><h3>API management</h3><p>Apigee Edge, Apigee X, Apigee Hybrid, Apigee Cassandra, API proxies, shared flows</p></article>
+<article><h3>Monitoring</h3><p>Prometheus, Grafana, Alertmanager, PromQL, CloudWatch</p></article>
+<article><h3>Practices and tools</h3><p>Release management, production support, incident management, event-driven architecture, Jira, ServiceNow, Kanban</p></article>
+<article><h3>AI and automation</h3><p>Claude Code, MCP server configuration, prompt engineering</p></article>
+</div>
+<h2 id="education">Certifications and education</h2>
+<article><h3>Certifications</h3><p>Microsoft Certified: Azure Administrator Associate<br>HashiCorp Certified: Terraform Associate (002)</p></article>
+<article><h3>B.E. Computer Engineering, 2017 to 2020</h3><p>Bapurao Deshmukh College of Engineering, RTMNU (Nagpur University)</p></article>
+<article><h3>Diploma in Computer Engineering, 2012 to 2017</h3><p>Government Polytechnic Arvi, Wardha (MSBTE)</p></article>
+<h2 id="contact">Contact</h2>
+<p><a href="mailto:ak.chandankhede@outlook.com">ak.chandankhede@outlook.com</a></p>
+</main>
+<footer><p>© 2026 Akshay Chandankhede</p></footer>
+<script>
+"use strict";
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const role = document.getElementById('role'), roles = ['DevOps Engineer', 'Cloud Engineer', 'Site Reliability Engineer'];
+if (!still) {
+    let r = 0, n = 0, d = 1;
+    (function type() { const w = roles[r]; n += d; role.textContent = w.slice(0, n) + '_'; let t = d > 0 ? 80 : 40; if (n == w.length) {
+        d = -1;
+        t = 1500;
+    }
+    else if (n == 0) {
+        d = 1;
+        r = (r + 1) % 3;
+    } setTimeout(type, t); })();
+    const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) {
+        e.target.classList.remove('hide');
+        io.unobserve(e.target);
+    } }));
+    document.querySelectorAll('article,ol>li').forEach(e => { e.classList.add('hide'); io.observe(e); });
+}
+const c = document.getElementById('net'), x = c.getContext('2d');
+let p = [], m = { x: -999, y: -999 };
+function size() { c.width = innerWidth; c.height = innerHeight; p = Array.from({ length: Math.min(90, innerWidth / 14 | 0) }, () => ({ x: Math.random() * c.width, y: Math.random() * c.height, a: Math.random() - .5, b: Math.random() - .5 })); draw(); }
+function line(a, b) { const d = Math.hypot(a.x - b.x, a.y - b.y); if (d < 130) {
+    x.globalAlpha = 1 - d / 130;
+    x.beginPath();
+    x.moveTo(a.x, a.y);
+    x.lineTo(b.x, b.y);
+    x.stroke();
+} }
+function draw() { x.clearRect(0, 0, c.width, c.height); x.strokeStyle = x.fillStyle = '#ff2633'; p.forEach((a, i) => { if (!still) {
+    a.x = (a.x + a.a * .5 + c.width) % c.width;
+    a.y = (a.y + a.b * .5 + c.height) % c.height;
+} x.globalAlpha = 1; x.fillRect(a.x - 1, a.y - 1, 2, 2); for (let j = i + 1; j < p.length; j++)
+    line(a, p[j]); line(a, m); }); }
+onresize = size;
+onpointermove = (e) => m = { x: e.clientX, y: e.clientY };
+size();
+if (!still)
+    (function loop() { draw(); requestAnimationFrame(loop); })();
+const nav = document.querySelector('nav');
+const menu = document.getElementById('menu');
+function setMenu(open) { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', String(open)); menu.textContent = open ? 'Close' : 'Menu'; }
+menu.onclick = () => setMenu(!nav.classList.contains('open'));
+nav.onclick = (e) => { if (e.target.tagName === 'A')
+    setMenu(false); };
+addEventListener('keydown', (e) => { if (e.key === 'Escape')
+    setMenu(false); });
+const links = Array.from(nav.querySelectorAll('a'));
+function spy() {
+    let current = '';
+    links.forEach(a => { const h = document.querySelector(a.getAttribute('href')); if (h.getBoundingClientRect().top < innerHeight * .4)
+        current = a.hash; });
+    links.forEach(a => a.classList.toggle('on', a.hash === current));
+    const max = document.documentElement.scrollHeight - innerHeight;
+    document.getElementById('bar').style.width = (max > 0 ? scrollY / max * 100 : 0) + '%';
+}
+addEventListener('scroll', spy, { passive: true });
+spy();
+const title = document.querySelector('h1');
+const full = (title.textContent || '').trim();
+if (!still) {
+    title.setAttribute('aria-label', full);
+    title.textContent = '';
+    let i = 0;
+    full.split(' ').forEach((word, w) => {
+        if (w)
+            title.append(' ');
+        const s = document.createElement('span');
+        s.className = 'word';
+        s.setAttribute('aria-hidden', 'true');
+        Array.from(word).forEach(ch => { const l = document.createElement('b'); l.textContent = ch; l.style.animationDelay = (1.2 + i++ * .07) + 's'; s.append(l); });
+        title.append(s);
+    });
+}
+const log = document.getElementById('log');
+const hour = new Date().getHours();
+const hello = (hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening') + '. Welcome to Akshay’s profile.';
+const msg = hello + ' 5+ years in DevOps. 250+ APIs migrated to Apigee X. Scroll to explore.';
+if (still)
+    log.textContent = msg;
+else {
+    let k = 0;
+    (function say() { log.textContent = msg.slice(0, ++k); if (k < msg.length)
+        setTimeout(say, 35);
+    else
+        document.getElementById('ai').classList.add('done'); })();
+}
+</script>
+</body>
+</html>
